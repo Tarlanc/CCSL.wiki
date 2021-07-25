@@ -38,11 +38,35 @@ Die Bausteine enthalten folgende Elemente:
 * [Datenanalyse und Erkenntnispotentiale](Baustein-GL-Anw-Analayse)
 * [Fortschritt in der Wissenschaft / Pushing the Boundaries](Baustein-GL-Anw-Fortschritt)
 #### Methoden
-*
+* [Datenzugang: Web scraping](Baustein-GL-Meth-Webscraping)
+* [Datenzugang: API](Baustein-GL-Meth-API)
+* [Datenzugang: Datenbanken](Baustein-GL-Meth-Datenbanken)
+* [Datenanalyse: Maschinelles Lernen](Baustein-GL-Meth-Machinelearning)
+* [Datenanalyse: Automatisierte Inhaltsanalyse von Texten](Baustein-GL-Meth-AutoIA)
+* [Datenanalyse: Computer Vision](Baustein-GL-Meth-Computervision]
+* [Datenzugang: Web-Tracking](Baustein-GL-Meth-Tracking)
+* [Online-/Feldexperimente](Baustein-GL-Meth-Experimente)
+* [Datenanalyse: Netzwerkanalyse](Baustein-GL-Meth-Netzwerk)
+* [Simulationen](Baustein-GL-Meth-Simulation)
+* [Datenanalyse: Auswertung Web-Spezifischer Daten](Baustein-GL-Meth-Webdaten)
 #### Aspekte
-*
+* [Ethische Aspekte](Baustein-GL-Asp-Ethisch)
+* [Rechtliche Aspekte](Baustein-GL-Asp-Rechtlich)
+* [Technische Aspekte](Baustein-GL-Asp-Technisch)
 #### Programmierkenntnisse
-* 
+* [Grundlagen 1: Grundlagen des Programmierens](Baustein-GL-Prog-Grundlagen)
+* [Grundlagen 2: Funktionen](Baustein-GL-Prog-Funktionen)
+* [Grundlagen 3: Kontrollstrukturen](Baustein-GL-Prog-Kontrollstrukturen)
+* [Grundlagen 4: Dateien und Datensätze](Baustein-GL-Prog-Dateien)
+* [Vertiefung: CLIs und Batches](Baustein-GL-Prog-CLI)
+* [Vertiefung: Versionskontrolle](Baustein-GL-Prog-Version)
+* [Anwendung: Textanalyse](Baustein-GL-Prog-Textanalyse)
+* [Anwendung: Navigieren im WWW](Baustein-GL-Prog-WWW)
+* [Anwendung: Bildanalyse](Baustein-GL-Prog-Bild)
+* [Anwendung: API verwenden](Baustein-GL-Prog-API)
+* [Anwendung: Monte Carlo Simulation](Baustein-GL-Prog-MC)
+* [Anwendung: Agentenbasierte Modelle](Baustein-GL-Prog-ABM)
+* [Anwendung: Ausgefallene Verfahren](Baustein-GL-Prog-Weitere)
 
 ### Automatische Inhaltsanalyse
 *
