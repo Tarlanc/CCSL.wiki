@@ -19,7 +19,7 @@ Das Ziel einer CCS-Grundlagenveranstaltung besteht darin, ein Grundverständnis 
 * technische Aspekte
 * Anwendung CM: z.B. Anwendung in Studien oder Anwendung einer ausgewählten CM 
 
-** Idee für die konkrete Umsetzung dieser Lernziele:** Mix aus Breite und Tiefe -  Verfahren in der Breite vorstellen und dann für 1-2 Methoden in die Tiefe gehen, dort auch Probleme diskutieren. 
+**Idee für die konkrete Umsetzung dieser Lernziele:** Mix aus Breite und Tiefe -  Verfahren in der Breite vorstellen und dann für 1-2 Methoden in die Tiefe gehen, dort auch Probleme diskutieren. 
 Erste Ideen für Bestandteile/Bausteine einer Grundlagenveranstaltung
 
 Vorschlag zur Strukturierung: Für ein erstes Brainstorming kann es helfen, alle Teilbereiche der CCS strukturiert aufzuschreiben. Die folgende Strukturierung ist ein erster Vorschlag. Keiner der Punkte ist vollständig und vielleicht braucht es sogar noch eine feinere Untergliederung.
