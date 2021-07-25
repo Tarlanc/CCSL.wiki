@@ -54,8 +54,10 @@ Grundlage für die meisten Bausteine der Grundlagenveranstaltung
 Zwei Grundlagenartikel zur Entstehung des Feldes in Science:
 * https://science.sciencemag.org/content/323/5915/721 
 * https://science.sciencemag.org/content/369/6507/1060
+
 Artikel von Hox zu Computational Social Science Methodology:
 * https://econtent.hogrefe.com/doi/10.1027/1614-2241/a000127
+
 Artikel zu Computational Communication Science:
 * Atteveldt, W. & Peng (2018).
 * Hilbert, M., Barnett, G., Blumenstock, J., Contractor, N., Diesner, J., Frey, S., ... & Zhu, J. J. (2019). Computational communication science: A methodological catalyzer for a maturing discipline.
