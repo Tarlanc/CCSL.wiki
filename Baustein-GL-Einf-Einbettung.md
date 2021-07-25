@@ -1,4 +1,6 @@
 # Baustein: Grundlagen - Einführung - Einbettung und Definition der CCS
+Quick Links: [Home](Home) | [Konzept Grundlagenveranstaltung](Konzept-) | [Bausteine](Bausteine)
+
 ## Bezeichnung: 
 Einbettung und Definition von CCS
 
