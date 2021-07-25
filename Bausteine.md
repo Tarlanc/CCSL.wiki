@@ -26,7 +26,25 @@ Die Bausteine enthalten folgende Elemente:
 ## Bausteine
 ### Grundlagenveranstaltung
 #### Allgemeine Einführung
-* [Einbettung und Definition](Baustein-GL-Einf-Einbettung)
-### Automatische Inhaltsanalyse
+* [Einbettung und Definition der CCS](Baustein-GL-Einf-Einbettung)
+* [Entstehung der CCS](Baustein-GL-Einf-Entstehung)
+* [Einblicke in Wissenschaft und Wirtschaft](Baustein-GL-Einf-Einblicke)
+* [Datentypen und Datenstrukturen](Baustein-GL-Einf-Daten)
+* [Generelle rechtliche, technische und ethische Überlegungen](Baustein-GL-Einf-Ueberlegungen)
+#### Anwendungsbereiche
+* [Automatische Beobachtung und Sammlung personenbezogener Daten](Baustein-GL-Anw-Beobachtung)
+* [Automatische Sammlung von Mediendaten](Baustein-GL-Anw-Medien)
+* [Automatische Sammlung von Daten über die Welt](Baustein-GL-Anw-Welt)
+* [Datenanalyse und Erkenntnispotentiale](Baustein-GL-Anw-Analayse)
+* [Fortschritt in der Wissenschaft / Pushing the Boundaries](Baustein-GL-Anw-Fortschritt)
+#### Methoden
+*
+#### Aspekte
+*
+#### Programmierkenntnisse
+* 
 
+### Automatische Inhaltsanalyse
+*
 ### Netzwerkanalyse
+*
