@@ -26,7 +26,7 @@ Die Bausteine enthalten folgende Elemente:
 ## Bausteine
 ### Grundlagenveranstaltung
 #### Allgemeine Einführung
-* [Einbettung und Definition](Baustein GL Einf Einbettung)
+* [Einbettung und Definition](Baustein-GL-Einf-Einbettung)
 ### Automatische Inhaltsanalyse
 
 ### Netzwerkanalyse
