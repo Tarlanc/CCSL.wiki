@@ -14,78 +14,85 @@ Das Ziel einer CCS-Grundlagenveranstaltung besteht darin, ein Grundverständnis 
 * Anwendungsfelder von CCS kennenlernen: Datenerfassung; Datenmanagement; Datenauswertung (+ Data Storytelling?)
 * Ethische und rechtliche Aspekte vermitteln
 * Überblick CMs: Welche CMs gibt es → Verknüpfung zu Anwendungsfeldern aus Punkt 2 
-* Was kann mit CMs erreicht werden und was nicht? 
-* Unter welchen Umständen können CM angewendet werden und welche Herausforderungen und Grenzen bestehen dabei?
-* technische Aspekte
+  * Was kann mit CMs erreicht werden und was nicht? 
+  * Unter welchen Umständen können CM angewendet werden und welche Herausforderungen und Grenzen bestehen dabei?
+  * technische Aspekte
 * Anwendung CM: z.B. Anwendung in Studien oder Anwendung einer ausgewählten CM 
 
 **Idee für die konkrete Umsetzung dieser Lernziele:** Mix aus Breite und Tiefe -  Verfahren in der Breite vorstellen und dann für 1-2 Methoden in die Tiefe gehen, dort auch Probleme diskutieren. 
-Erste Ideen für Bestandteile/Bausteine einer Grundlagenveranstaltung
+
+## Erste Ideen für Bestandteile/Bausteine einer Grundlagenveranstaltung
 
 Vorschlag zur Strukturierung: Für ein erstes Brainstorming kann es helfen, alle Teilbereiche der CCS strukturiert aufzuschreiben. Die folgende Strukturierung ist ein erster Vorschlag. Keiner der Punkte ist vollständig und vielleicht braucht es sogar noch eine feinere Untergliederung.
 
-Allgemeine Einführung (Lead: Jens Vogelgesang; Jule Scheper, Johanna Schäwel, Hannah Schmid-Petri):
+### Allgemeine Einführung 
+_Bearbeitet von : Jens Vogelgesang; Jule Scheper, Johanna Schäwel, Hannah Schmid-Petri_
 
-Anmerkungen: Wir empfehlen, die CCS-Grundlagenveranstaltung mit einer allgemeinen Einführung ins Thema zu beginnen. Dafür empfehlen wir unterschiedliche Bausteine, die zu mehreren Sitzungen (Empfehlung zwei bis max. drei Sitzungen) zusammengefasst werden können. So ist es beispielsweise möglich, die allgemeine Einführung mit dem Baustein “Definition und Einbettung von CCS” zu beginnen und erst dann genauer auf die “Entstehung von CCS” einzugehen. Genauso ist es aber möglich, mit der “Entstehung CCS” zu beginnen und erst Entwicklungen hin zu CCS zu besprechen und dann die “Definition und Einbettung von CCS” zu besprechen. Die allgemeine Einführung bietet sich sowohl für theoriefokussierte als auch anwendungsbezogene Kurse an.
+_Anmerkungen_: Wir empfehlen, die CCS-Grundlagenveranstaltung mit einer allgemeinen Einführung ins Thema zu beginnen. Dafür empfehlen wir unterschiedliche Bausteine, die zu mehreren Sitzungen (Empfehlung zwei bis max. drei Sitzungen) zusammengefasst werden können. So ist es beispielsweise möglich, die allgemeine Einführung mit dem Baustein “Definition und Einbettung von CCS” zu beginnen und erst dann genauer auf die “Entstehung von CCS” einzugehen. Genauso ist es aber möglich, mit der “Entstehung CCS” zu beginnen und erst Entwicklungen hin zu CCS zu besprechen und dann die “Definition und Einbettung von CCS” zu besprechen. Die allgemeine Einführung bietet sich sowohl für theoriefokussierte als auch anwendungsbezogene Kurse an.
 
-Baustein “Definition und Einbettung von CCS”: Definitionsarbeit (CCS & Computational Methods - z.B. auch Abgrenzung von klassischen Methoden); Einbettung CCS in Forschungsprozess KoWi (Gütekriterien - allgemeine Wiederholung)
-Baustein “Entstehung CCS”: Überblick über relevante Entwicklungen, die CCS möglich/notwendig gemacht haben (Entstehung und Zugänglichkeit großer Datenmenge + Anwendung/Zugang informatorische Methoden/CM). Bedeutung dieser Entwicklungen für (Kommunikations-)wissenschaft → Entstehung CCS
-Baustein “Einblicke in Wissenschaft und Wirtschaft”: Beispiele aus Wissenschaft, aber auch Wirtschaft (z.B. Data Scientists) 
-Baustein “Digitale Daten: Datentypen und Datenstrukturen”: Überblick über unterschiedliche Datentypen und Datenstrukturen 
-Baustein “Generelle rechtliche, technische und ethische Überlegungen”: (individuelle / gesellschaftliche Perspektive - z.B. wie handle ich selbst ethisch verantwortlich, aber wie sieht es auch mit Playern wie Google & Co. aus)→ Rolle der GAFAM (Google (Alphabet), Amazon, Facebook, Apple und Microsoft) für das Forschungsfeld der CSS mit Blick auf Datenbesitz und Bereitstellung von Web-Services (z.B. Language to Text, Google Cloud Vision API usw.) → China mit einbeziehen (Alibaba, Baidu ,Tencent) 
+* Baustein “Definition und Einbettung von CCS”: Definitionsarbeit (CCS & Computational Methods - z.B. auch Abgrenzung von klassischen Methoden); Einbettung CCS in Forschungsprozess KoWi (Gütekriterien - allgemeine Wiederholung)
+* Baustein “Entstehung CCS”: Überblick über relevante Entwicklungen, die CCS möglich/notwendig gemacht haben (Entstehung und Zugänglichkeit großer Datenmenge + Anwendung/Zugang informatorische Methoden/CM). Bedeutung dieser Entwicklungen für (Kommunikations-)wissenschaft → Entstehung CCS
+* Baustein “Einblicke in Wissenschaft und Wirtschaft”: Beispiele aus Wissenschaft, aber auch Wirtschaft (z.B. Data Scientists) 
+* Baustein “Digitale Daten: Datentypen und Datenstrukturen”: Überblick über unterschiedliche Datentypen und Datenstrukturen 
+* Baustein “Generelle rechtliche, technische und ethische Überlegungen”: (individuelle / gesellschaftliche Perspektive - z.B. wie handle ich selbst * ethisch verantwortlich, aber wie sieht es auch mit Playern wie Google & Co. aus)→ Rolle der GAFAM (Google (Alphabet), Amazon, Facebook, Apple und Microsoft) für das Forschungsfeld der CSS mit Blick auf Datenbesitz und Bereitstellung von Web-Services (z.B. Language to Text, Google Cloud Vision API usw.) → China mit einbeziehen (Alibaba, Baidu ,Tencent) 
 
 
+### Anwendungsfelder
+_Bearbeitet von: Johanna Schäwel, Martin Wettstein, Julia Niemann-Lenz, Gerret von Nordheim, Marc Jungblut_
 
-Anwendungsfelder (Lead: Johanna Schäwel, Martin Wettstein, Julia Niemann-Lenz, Gerret von Nordheim, Marc Jungblut):
 Unter Anwendungsfeldern werden die groben Einsatzgebiete der CCS gesammelt. Also jene Bereiche, in welchen computerunterstützte Methoden eingesetzt werden. Zu jedem Anwendungsfeld gibt es technische, rechtliche und ethische Überlegungen:
 
-Anmerkung: In unserem Baukasten sollten wir zwar alle Bereiche aufzeigen, aber auch deutlich machen, dass sich CCS-Lehrende dann für ihre Veranstaltung auch nur einzelne Bereiche rauspicken können (Empfehlungen, wann welche Bereiche Sinn machen - z.B. welche für Bachelorniveau geeignet sind). Für einzelne Bestandteile können z.B. von uns z.B. Beispielstudien verlinkt werden.
-Daten auf 3 Ebenen (3 Bausteine):
-User Tracking: Automatische Beobachtung und Sammlung von personenbezogenen Daten (z.B: Kommunikationsverhalten auf sozialen Medien, Bildschirmverlauf auf dem Smartphone, Bewegungsdaten) (Julia)
-Inhalte: Automatische Sammlung von Mediendaten (z.B: Sammlung von Texten aus Datenbanken und Websites, Sammlung von Social Media Posts, Sammlung von Nutzungsinformationen auf Medienseite, Sammlung von social cues wie Links, Likes, Shares, Retweets) (Marc)
-Metadaten: Automatische Sammlung von Daten über die Welt (z.B.: Data mining von Daten auf Websites und in Repositories) (Gerret)
-“Erkenntnispotentiale”: (Martin)
-Auswertung von grossen Datenmengen (z.B: Gigabytes von Logfiles, zigtausende von Bildern, Data Mining in relationalen Datenbanken)
-Auswertung von neuen Datenquellen (z.B: Bilder, Audio, Video, Sequenzdaten, feinkörnige Längsschnittdaten, Multimodale Inhalte)
-Klassifikation und Aufspüren von Ereignissen oder Entwicklungen (z.B: Real-Time monitoring von Kommunikation, Pattern detection)
-Fortschritt in der Wissenschaft / Pushing the boundaries (Johanna)
-Methodenentwicklung bei der Datenauswertung bekannter Daten (z.B: Testverfahren, neue Reliabilitätsanalysen, simulierte Baseline-Daten, specification curves)
-Theorieentwicklung und -spezifikation (z.B: Plausibilitätsanalysen mittels Simulation)
+_Anmerkung_: In unserem Baukasten sollten wir zwar alle Bereiche aufzeigen, aber auch deutlich machen, dass sich CCS-Lehrende dann für ihre Veranstaltung auch nur einzelne Bereiche rauspicken können (Empfehlungen, wann welche Bereiche Sinn machen - z.B. welche für Bachelorniveau geeignet sind). Für einzelne Bestandteile können z.B. von uns z.B. Beispielstudien verlinkt werden.
+
+**Daten auf 3 Ebenen:**
+* User Tracking: Automatische Beobachtung und Sammlung von personenbezogenen Daten (z.B: Kommunikationsverhalten auf sozialen Medien, Bildschirmverlauf auf dem Smartphone, Bewegungsdaten) (Julia)
+* Inhalte: Automatische Sammlung von Mediendaten (z.B: Sammlung von Texten aus Datenbanken und Websites, Sammlung von Social Media Posts, Sammlung von Nutzungsinformationen auf Medienseite, Sammlung von social cues wie Links, Likes, Shares, Retweets) (Marc)
+* Metadaten: Automatische Sammlung von Daten über die Welt (z.B.: Data mining von Daten auf Websites und in Repositories) (Gerret)
+
+**Erkenntnispotentiale:**
+* Auswertung von grossen Datenmengen (z.B: Gigabytes von Logfiles, zigtausende von Bildern, Data Mining in relationalen Datenbanken)
+* Auswertung von neuen Datenquellen (z.B: Bilder, Audio, Video, Sequenzdaten, feinkörnige Längsschnittdaten, Multimodale Inhalte)
+* Klassifikation und Aufspüren von Ereignissen oder Entwicklungen (z.B: Real-Time monitoring von Kommunikation, Pattern detection)
+* Fortschritt in der Wissenschaft / Pushing the boundaries
+* Methodenentwicklung bei der Datenauswertung bekannter Daten (z.B: Testverfahren, neue Reliabilitätsanalysen, simulierte Baseline-Daten, specification curves)
+* Theorieentwicklung und -spezifikation (z.B: Plausibilitätsanalysen mittels Simulation)
 
 
-Methoden (Lead: Julia Niemann-Lenz, Mario Haim, Philipp Müller):
+### Methoden 
+_Bearbeitet von: Julia Niemann-Lenz, Mario Haim, Philipp Müller_
+
 Übersicht über Computergestützte Methoden, die bei bestimmten Anwendungsfeldern zum Einsatz kommen können. Im Moment fehlen hier noch traditionelle (nicht explizit computerisierte) Methoden, die ebenfalls verwendet werden können, um die Flut von Daten handhabbar und Analysierbar zu machen (z.B: Tagebuch, Surveys, Manuelle Inhaltsanalyse, Qualitative Inhaltsanalyse). Diese müssen ja nicht speziell behandelt werden sondern können als Alternativen in den Anwendungsfeldern genannt werden.
 
-Anmerkung: Für unseren Baukasten alles aufzählen, aber dann deutlich machen, dass sich Lehrende einzelne Methoden rauspicken können (Empfehlung, wann was Sinn macht - z.B. für Bachelorniveau). 
+_Anmerkung_: Für unseren Baukasten alles aufzählen, aber dann deutlich machen, dass sich Lehrende einzelne Methoden rauspicken können (Empfehlung, wann was Sinn macht - z.B. für Bachelorniveau). 
 
-Automatisierte Inhaltsanalyse von Texten (Text Mining, Supervised und Unsupervised ML, Distributional Semantics, Syntaktische Analyse)
-Computer Vision (Bildanalyse, Video Analyse, Bildklassifikation)
-Web scraping
-Zugang zu Datenbanken und API
-Parallel processing / Cloud Computing
-Real-Time Auswertungen von Feeds
-Sequenzanalyse-Verfahren
-Längsschnittanalyse-Verfahren
-Automatisierte Tests
-Agentenbasierte Simulation
-Monte Carlo Simulation
-Generieren von Text aus Daten
+* Automatisierte Inhaltsanalyse von Texten (Text Mining, Supervised und Unsupervised ML, Distributional Semantics, Syntaktische Analyse)
+* Computer Vision (Bildanalyse, Video Analyse, Bildklassifikation)
+* Web scraping
+* Zugang zu Datenbanken und API
+* Parallel processing / Cloud Computing
+* Real-Time Auswertungen von Feeds
+* Sequenzanalyse-Verfahren
+* Längsschnittanalyse-Verfahren
+* Automatisierte Tests
+* Agentenbasierte Simulation
+* Monte Carlo Simulation
+* Generieren von Text aus Daten
 
-Aspekte (Lead: Mario Haim, Julian Unkel, Jens Vogelgesang):
+### Aspekte
+_Bearbeitet von: Mario Haim, Julian Unkel, Jens Vogelgesang_
+
 Nachdem in Punkt 2 und 3 ein Überblick gegeben wurde, sollen in diesem Bereich dann einzelne Anwendungsfelder und CMs genauer besprochen werden. 
-
 Anmerkung: Hier können selbstverständlich nicht alle Anwendungsbereiche und CMs besprochen werden. Darum auch hier eine Empfehlung, welche sich wann anbieten. 
 
-Ethische
-Forschungsfragen und Relevanz: Was genau wird in einem Anwendungsfeld untersucht und wieso? Was hat diese Methode für Vorteile gegenüber anderen?
-Rechtliche Aspekte, Grenzen und nötige Abklärungen: Das betrifft Nutzervereinbarungen, rechtliche Grenzen in der Nutzung und Speicherung von Daten, Schutz von Daten, Lizenzierung von Programmen, Zitation und Veröffentlichung von Inhalten, Open-Data-Bemühungen, Terms-of-Service-Diskussion, “post-API age” …
+* Forschungsfragen und Relevanz: Was genau wird in einem Anwendungsfeld untersucht und wieso? Was hat diese Methode für Vorteile gegenüber anderen?
+* Rechtliche Aspekte, Grenzen und nötige Abklärungen: Das betrifft Nutzervereinbarungen, rechtliche Grenzen in der Nutzung und Speicherung von Daten, Schutz von Daten, Lizenzierung von Programmen, Zitation und Veröffentlichung von Inhalten, Open-Data-Bemühungen, Terms-of-Service-Diskussion, “post-API age” …
 https://de.ejo-online.eu/digitales/web-scraping-in-deutschland-eine-halblegale-sache 
 https://www.konsortswd.de/wp-content/uploads/RatSWD_Output4.6_BigData.pdf 
-Ethische Aspekte: Sowohl im Umgang mit personenbezogenen Daten (über die rechtlichen Grundlagen hinaus!) als auch im Umgang mit der Forschung und den Daten an sich (p-hacking lässt sich wunderbar automatisieren, ist aber nicht vertretbar)
-Technische Aspekte: Hardware (physische oder virtuelle Server) und Software (R, Python, Facepager usw.), die benötigt wird, verfügbare Programme und Pakete und deren Grenzen und Besonderheiten, bekannte Probleme bei der Anwendung, Anforderungen an Reproduzierbarkeit/Replizierbarkeit (Versionsdokumentierung, Open Materials, Zitation genutzter Software)
-Welche Archive mit CSS gibt es? Welche kommerziellen Anbieter für Daten gibt es?
-Aktueller Stand der Forschung: Beispiele aus der aktuellen Forschungsliteratur und kritische Rezeption derselben.
-Ausblick auf künftige und aktuell in der Forschung behandelte Neuerungen.
+* Ethische Aspekte: Sowohl im Umgang mit personenbezogenen Daten (über die rechtlichen Grundlagen hinaus!) als auch im Umgang mit der Forschung und den Daten an sich (p-hacking lässt sich wunderbar automatisieren, ist aber nicht vertretbar)
+* Technische Aspekte: Hardware (physische oder virtuelle Server) und Software (R, Python, Facepager usw.), die benötigt wird, verfügbare Programme und Pakete und deren Grenzen und Besonderheiten, bekannte Probleme bei der Anwendung, Anforderungen an Reproduzierbarkeit/Replizierbarkeit (Versionsdokumentierung, Open Materials, Zitation genutzter Software)
+* Welche Archive mit CSS gibt es? Welche kommerziellen Anbieter für Daten gibt es?
+* Aktueller Stand der Forschung: Beispiele aus der aktuellen Forschungsliteratur und kritische Rezeption derselben.
+* Ausblick auf künftige und aktuell in der Forschung behandelte Neuerungen.
 
 Programmierkenntnisse (Lead: Martin Wettstein, Julian Unkel, Julian Hohner)
 Abhängig von der Form der Lehrveranstaltung, ihrem Fokus und der methodischen Grundausbildung und Ausrichtung des Instituts können neben den theoretischen und praktischen Überlegungen auch konkrete Umsetzungen in einer beliebigen Programmiersprache behandelt werden.
