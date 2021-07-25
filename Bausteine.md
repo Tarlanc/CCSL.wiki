@@ -43,7 +43,7 @@ Die Bausteine enthalten folgende Elemente:
 * [Datenzugang: Datenbanken](Baustein-GL-Meth-Datenbanken)
 * [Datenanalyse: Maschinelles Lernen](Baustein-GL-Meth-Machinelearning)
 * [Datenanalyse: Automatisierte Inhaltsanalyse von Texten](Baustein-GL-Meth-AutoIA)
-* [Datenanalyse: Computer Vision](Baustein-GL-Meth-Computervision]
+* [Datenanalyse: Computer Vision](Baustein-GL-Meth-Computervision)
 * [Datenzugang: Web-Tracking](Baustein-GL-Meth-Tracking)
 * [Online-/Feldexperimente](Baustein-GL-Meth-Experimente)
 * [Datenanalyse: Netzwerkanalyse](Baustein-GL-Meth-Netzwerk)
