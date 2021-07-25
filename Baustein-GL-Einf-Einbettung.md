@@ -43,7 +43,7 @@ Grundlage für die meisten Bausteine der Grundlagenveranstaltung
 * Präsentation mit Diskussion
 * Jobportale anschauen und herausarbeiten
 ## Zeitbedarf: 
-* 90 min
+Empfohlene Zeit: 90 min
 ## Lehrmaterialien: 
 -
 ## Mögliche Übungen: 
