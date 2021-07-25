@@ -85,137 +85,47 @@ Nachdem in Punkt 2 und 3 ein Überblick gegeben wurde, sollen in diesem Bereich 
 Anmerkung: Hier können selbstverständlich nicht alle Anwendungsbereiche und CMs besprochen werden. Darum auch hier eine Empfehlung, welche sich wann anbieten. 
 
 * Forschungsfragen und Relevanz: Was genau wird in einem Anwendungsfeld untersucht und wieso? Was hat diese Methode für Vorteile gegenüber anderen?
-* Rechtliche Aspekte, Grenzen und nötige Abklärungen: Das betrifft Nutzervereinbarungen, rechtliche Grenzen in der Nutzung und Speicherung von Daten, Schutz von Daten, Lizenzierung von Programmen, Zitation und Veröffentlichung von Inhalten, Open-Data-Bemühungen, Terms-of-Service-Diskussion, “post-API age” …
-https://de.ejo-online.eu/digitales/web-scraping-in-deutschland-eine-halblegale-sache 
-https://www.konsortswd.de/wp-content/uploads/RatSWD_Output4.6_BigData.pdf 
+* Rechtliche Aspekte, Grenzen und nötige Abklärungen: Das betrifft Nutzervereinbarungen, rechtliche Grenzen in der Nutzung und Speicherung von Daten, Schutz von Daten, Lizenzierung von Programmen, Zitation und Veröffentlichung von Inhalten, Open-Data-Bemühungen, Terms-of-Service-Diskussion, "post-API age"
+  * https://de.ejo-online.eu/digitales/web-scraping-in-deutschland-eine-halblegale-sache 
+  * https://www.konsortswd.de/wp-content/uploads/RatSWD_Output4.6_BigData.pdf 
 * Ethische Aspekte: Sowohl im Umgang mit personenbezogenen Daten (über die rechtlichen Grundlagen hinaus!) als auch im Umgang mit der Forschung und den Daten an sich (p-hacking lässt sich wunderbar automatisieren, ist aber nicht vertretbar)
 * Technische Aspekte: Hardware (physische oder virtuelle Server) und Software (R, Python, Facepager usw.), die benötigt wird, verfügbare Programme und Pakete und deren Grenzen und Besonderheiten, bekannte Probleme bei der Anwendung, Anforderungen an Reproduzierbarkeit/Replizierbarkeit (Versionsdokumentierung, Open Materials, Zitation genutzter Software)
 * Welche Archive mit CSS gibt es? Welche kommerziellen Anbieter für Daten gibt es?
 * Aktueller Stand der Forschung: Beispiele aus der aktuellen Forschungsliteratur und kritische Rezeption derselben.
 * Ausblick auf künftige und aktuell in der Forschung behandelte Neuerungen.
 
-Programmierkenntnisse (Lead: Martin Wettstein, Julian Unkel, Julian Hohner)
+### Programmierkenntnisse
+_Bearbeitet von: Martin Wettstein, Julian Unkel, Julian Hohner_
+
 Abhängig von der Form der Lehrveranstaltung, ihrem Fokus und der methodischen Grundausbildung und Ausrichtung des Instituts können neben den theoretischen und praktischen Überlegungen auch konkrete Umsetzungen in einer beliebigen Programmiersprache behandelt werden.
 Wird die Programmierung einer Methode oder der Einsatz von Paketen/Bibliotheken in einzelnen Anwendungsfeldern thematisiert, sind bestimmte Grundkenntisse unbedingt erforderlich. Da eine Grundlagenveranstaltung CCS auf keinen Fall Raum bietet, um alle Grundkenntnisse zu vermitteln, sind die Punkte nachstehend in zwei Gruppen gegliedert: Vorkenntnisse sind Inhalte, die bereits in der Methodenausbildung (z.B: Statistik, empirische Methoden) vermittelt werden sollten und als Voraussetzung für die CCS-Vorlesung angenommen werden können. Falls diese Kompetenzen nicht zum allgemeinen Lehrstoff gehören, wäre eine begleitende oder vorgelagerte Vorlesung zu Programmierkenntnissen empfehlenswert. Programmiertechniken sind jene Inhalte, die in der CCS-Vorlesung mit diesen Grundkenntnissen behandelt werden können, um Studierenden die eigene Umsetzung der vermittelten Methoden zu ermöglichen.
 
 Die Auflistung ist bewusst offen gehalten, damit unterschiedliche Programmiersprachen verwendet werden können. In den meisten Fällen wird sich aber eine Umsetzung in einer objektorientierten und leicht verständlichen Sprache mit grosser Online-Community empfehlen (z.B: R oder Python).
 
-Vorkenntnisse
+**Vorkenntnisse**
 
-Baustein 1:
-Grundbausteine:
-Objekte, Objektklassen, Datentypen (R, Python, Java)
-Definition von Variabeltypen und -Grössen  (C, Pascal)
-Operationen:
-Mathematische Operationen
-Logische Operationen
-Unverträgliche Objektklassen und Besonderheiten der Sprache (z.B: Multiplikation von Strings und Integern in R, Python, JavaScript)
-Syntax:
-Aufbau eines Befehls, reservierte Worte, Sonderzeichen
-Kommentierung (inkl. deren Notwendigkeit)
-Sequentielle Abfolge von Befehlen (fehlende Rückwirkung)
-Bedingungen, If-Statements
+* Baustein 1: Grundlagen
+* Baustein 2: Funktionen und Methoden
+* Baustein 3: Kontrollstrukturen
+* Baustein 4: Dateien
+* Baustein 5: 
+* Baustein 6: 
 
-Baustein 2:
-Funktionen und Methoden:
-Unterschied zwischen Funktion und Methode (R, Python)
-Definition, Aufruf und Verwendung
-Fehlermeldungen
-Lesen einer Fehlermeldung: Typ, Stelle im Programm, mögliche problematische Stelle
-Typen von Fehlern und deren häufigste Ursachen
-Googeln nach Lösungen von Fehlermeldungen
-Hilfe
-Eingebaute Hilfetexte und Dokumentationen in der Sprache oder im IDE (z.B: ?, man, -help, Hilfe zu...)
-Formulieren einer Google-Anfrage zu einem Problem (Nomenklatur beim Suchen, hilfreiche und weniger hilfreiche Seiten, Umgang mit Stackoverflow)
-Minimal Reproducible Examples
-Hilfeangebote der Universität, falls vorhanden.
-Externe Ressourcen
-Pakete/Bibliotheken laden, einbinden und verstehen
-Dokumentationen von Paketen/Bibliotheken verstehen
-Bestandteile von Programmen in das eigene Programm einbinden
-
-Baustein 3:
-Schleifen
-For-Schleife
-While-Schleife (inkl. Abbruch von Endlosschleifen erzwingen)
-Anwendung:
-Einfache Algorithmen (Suche, Sortieren, Grafische Ausgabe, Ein-/Ausgabe von Text..)
-Data Wrangling (Dateien einlesen, Subsets von Daten erstellen, Einträge suchen, Recodierung, Deskriptive Statistik)
-Explorative Datenanalyse (Grafische Outputs, einfache statistische Verfahren)
+**Programmiertechniken der CCS**
+* Baustein Textanalyse
+* Baustein Navigation im WWW
+* Baustein Bildanalyse
+* Baustein API verwenden
+* Baustein Monte Carlo Simulation
+* Baustein Agentenbasierte Simulaton
+* Baustein Ausgefallene statistische Verfahren: 
 
 
-Programmiertechniken der CCS
-Baustein 4: Textanalyse: Durchführung einer Analyse digitaler Texte vom Rohformat der Texte bis zu einem sauber aufbereiteten und statistisch aussagekräftigen Ergebnis.
-Empfehlungen für Pakete und Literatur (z.B: quanteda (R), NLTK (Python), tm (R) )
-Pre-Processing digitaler Texte (Codierung, Stemming, Tokenizing, POS-Tagging, Stop Words…)
-Text Mining (Schlüsselwortsuche, Regular Expressions)
-Unsupervised Machine Learning (Clusteranalyse, Topic Modeling, Word Clouds, Netzwerkanalyse, SSA)
-Supervised Machine Learning (Regression, Naive Bayes, SVM, Decision Trees…)
-
-Baustein 5: Navigation im WWW: Webcrawling und Webscraping anwenden, um die Inhalte mehrerer Webistes lokal zu speichern.
-Lesen und Parsen von HTML Code, um relevante Informationen (Links und Textinhalt) zu speichern.
-Rekursive Programmierung eines Webcrawlers
-Sinnvolle Speicherung von Inhalten in lokalen Dateien/Datenbanken
-
-Baustein 6: Bildanalyse: Verwendung von Online-Diensten und Cloud Computing zur Analyse von Bilddaten (OCR, Computer Vision)
-Umwandeln von Bildformaten und Vorbereiten eines Bildkorpus für die Analyse
-Anwählen eines Dienstes zur Bildanalyse (z.B. Tesseract / CloudVision / Tensorflow) und Initiieren einer Session.
-Verwenden der Resultate einer Bildanalyse
-
-Baustein 7: API verwenden: Einrichten und Verwenden eines API-Zugangs eines sozialen Netzwerkdienst, Google, oder einer Datenbank und Auswerten der Daten.
-Einrichten von Konten / Developer Accounts, die für einen Zugriff nötig sind.
-Verwenden der Authentifizierung (z.B. Oauth) mit Passworten, Tokens und Identifikation.
-Anfragen an die API formulieren und die Ergebnisse als Objekte empfangen.
-Sezieren von Ausgaben einer API (JSON, XML, Plain Text), um an relevante Informationen zu kommen.
-Lokale Speicherung der Rohdaten und von Tabellen, die aus diesen Daten generiert werden.
-
-Baustein 8: Monte Carlo Simulation: Aufbau einer Datentabelle, die bestimmen Voraussetzungen und Annahmen von Zusammenhängen in der Grundgesamtheit genügt.
-Verwenden von Zufallsgeneratoren und Vor- und Nachteile von Algorithmen
-Erzeugung von Datenreihen, die bestimmte Zusammenhänge aufweisen
-Qualitätskontrolle von Daten und Überprüfung und Dokumentation der Zusammenhänge und ihrer Konfidenzintervalle
-
-Baustein 9: Agentenbasierte Simulaton: Architektur eines ABM skizzieren, die Simulation implementieren, evaluieren und die Ergebnisse auswerten.
-Erstellen von Umwelt und Agenten
-Implementation von Regeln und Zulassen von Zufällen
-Implementation von Zeitschritten und Speicherung von Zwischenresultaten
-Test von Reliabilität und Validität
-Auswerten der Ergebnisse
-
-Baustein 10: Ausgefallene statistische Verfahren: Vertiefung von Verfahren zur Längsschnitt, Sequenz- oder Nichtlinearen Analyse (Bietet sich nur an, wenn ein ganz bestimmter Anwendungsfall vorliegt).
-Erläuterung von Paketen, die eine bestimmte Analyse bereitstellen
-Längsschnittanalyse mit einfachen Methoden ohne zusätzliche Pakete
-Einfache sequenzanalyse-Algorithmen und ihre Anwendung
-Curve-Fitting und interpolation einer optimalen Lösung
-Abschätzen von Fehlern bei Analysen, die keine Standardfehler und Vertrauensintervalle ausgeben (z.B: Interpretation des Outputs einer MCMC oder Implementation von Bootstrapping).
-4. Nächster Schritt: Ausarbeitung der Themenbereiche in Kleingruppen
-Aufgaben der Gruppen:
-Sichten, welche Inhalte fehlen noch?
-Ordnen, welche Reihenfolge ist sinnvoll?
-Ausdifferenzieren, welche Aspekte gehören dazu?
-Für welche Zielgruppe (Bachelor/Master) ist der Inhalt geeignet?
-Auf welchen Vorkenntnissen baut der Inhalt auf?
-Was sind die Lernziele?
-Relevante Literatur?
-Ziel: 
-Katalog mit “Bausteinen” variabler Länge
-Darauf aufbauend Beilspielsyllabus (im Anschluss, gemeinsam)
-
-
-Terminplan für Gruppenpräsentationen (immer 9 - 11 Uhr) → bis zu diesem Termin erarbeiten Kleingruppen die oben genannten Aufgaben, die wir dann in der großen Gruppe diskutieren
-20. Mai 2021 Gruppe 1
-27. Mai 2021 Gruppe 2
-10. Juni 2021 Gruppe 3
-24. Juni 2021 Gruppe 4
-08. Juli 2021 Gruppe 5
-
-Vorlage für Sitzungsformular
-
-
-5. Links/Beschreibungen anderer/vergleichbarer Curricula
-Julians Computational Political Communication Bookdown: https://bookdown.org/joone/ComputationalMethods/ 
-Computational Analysis of Communication der Amsterdamer: http://cssbook.net/ 
-Psychologisch getriebener R-/Statistik-/Computational-Einführungswerk: https://bookdown.org/ndphillips/YaRrr/ 
-CSS-Kurs von Nir Grinberg (Ben-Gurion University): https://css-sise.github.io/schedule.html 
-Buch “Textmining with R!” by Julia Silge & David Robinson: https://www.tidytextmining.com/ 
-Buch “BIT BY BIT: Social Research in the Digital Age” by Matthew J. Salganik: https://www.bitbybitbook.com/en/1st-ed/preface/ 
-Material des Summer Institutes in Computational Social Science: https://sicss.io/curriculum
+# Links/Beschreibungen anderer/vergleichbarer Curricula
+* Julians Computational Political Communication Bookdown: https://bookdown.org/joone/ComputationalMethods/ 
+* Computational Analysis of Communication der Amsterdamer: http://cssbook.net/ 
+* Psychologisch getriebener R-/Statistik-/Computational-Einführungswerk: https://bookdown.org/ndphillips/YaRrr/ 
+* CSS-Kurs von Nir Grinberg (Ben-Gurion University): https://css-sise.github.io/schedule.html 
+* Buch “Textmining with R!” by Julia Silge & David Robinson: https://www.tidytextmining.com/ 
+* Buch “BIT BY BIT: Social Research in the Digital Age” by Matthew J. Salganik: https://www.bitbybitbook.com/en/1st-ed/preface/ 
+* Material des Summer Institutes in Computational Social Science: https://sicss.io/curriculum
