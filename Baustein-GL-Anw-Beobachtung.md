@@ -15,7 +15,7 @@ Anwendungsfelder
 Julia Niemann-Lenz
 
 ## Empfohlenes Studienniveau: 
-* BA
+BA
 
 ## Lernziele: 
 * Anwendungsfelder von Computational Methods kennen, Potenziale verstehen
