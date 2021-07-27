@@ -1,4 +1,4 @@
-# Baustein: Generelle rechtliche, technische und ethische Überlegungen
+# Baustein: Grundlagen - Einführung - Generelle rechtliche, technische und ethische Überlegungen
 Quick Links: [Home](Home) | [Konzept Grundlagenveranstaltung](Konzept-Grundlagenveranstaltung) | [Bausteine](Bausteine)
 
 ## Bezeichnung: 
