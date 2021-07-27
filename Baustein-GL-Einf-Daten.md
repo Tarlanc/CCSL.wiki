@@ -49,13 +49,13 @@ Voraussetzung für:
 * Beispieldaten → gemeinsam in Daten reinschauen
 
 ## Zeitbedarf: 
-45min
+45min-90min, abhängig von Ausführlichkeit der Übung
 
 ## Lehrmaterialien: 
 keine
 
 ## Mögliche Übungen: 
-keine 
+* Gemeinsam Datensätze mit unterschiedlichen Datenformaten betrachten und diskutieren.
 
 ## Mögliche Prüfungsleistung:
 keine
