@@ -1,4 +1,4 @@
-# Baustein: Name
+# Baustein: Grundlagen - Einführung - Einblicke in Wissenschaft und Wirtschaft
 Quick Links: [Home](Home) | [Konzept Grundlagenveranstaltung](Konzept-Grundlagenveranstaltung) | [Bausteine](Bausteine)
 
 ## Bezeichnung: 
