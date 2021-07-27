@@ -1,4 +1,4 @@
-# Baustein: Datentypen und Datenstrukturen
+# Baustein: Grundlagen - Einführung - Datentypen und Datenstrukturen
 Quick Links: [Home](Home) | [Konzept Grundlagenveranstaltung](Konzept-Grundlagenveranstaltung) | [Bausteine](Bausteine)
 
 ## Bezeichnung: 
