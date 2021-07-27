@@ -1,3 +1,5 @@
+Quick Links: [Home](Home) | [Konzept Grundlagenveranstaltung](Konzept-Grundlagenveranstaltung) | [Bausteine](Bausteine)
+
 # Allgemeine Anmerkungen
 Das Ziel unserer AG besteht darin, eine Guideline für die KoWi-Community in Bezug auf die CCS-Lehre zu entwickeln. Unsere kleine Taskforce kümmert sich dabei im ersten Schritt um den Entwurf einer CCS-Grundlagenveranstaltung bzw. potenzielle Bestandteile einer solchen Veranstaltung. Wir wollen der Community einen “Bausteinkasten” anbieten, aus denen sich Bestandteile für die eigene CCS-Grundlagenveranstaltung rausgesucht werden können. Wir entwickeln also nicht “die eine CCS-Grundlagenveranstaltung”, da jede Uni/jedes Institut je nach Ausrichtung selbst entscheiden muss. Zu Beginn der Guideline möchten wir auch ein paar Worte dazu verlieren, wie die Grundlagenveranstaltung in die bisherige Methodenlehre integriert werden können/sollten. Außerdem wollen wir aufzeigen, welche Entscheidungen werden müssen. Am Ende des Leitfadens könnte z.B. eine Matrix stehen, die verschiedene (optionale) Bausteine einer Grundlagenveranstaltung beinhaltet und Entscheidungspfade zwischen den Bausteinen aufzeigt.
 
