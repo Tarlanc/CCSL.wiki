@@ -11,7 +11,7 @@ CCS-Grundlagen
 Anwendungsfelder
 
 ## Bearbeitet von: 
-Johanna
+Johanna Schäwel
 
 ## Empfohlenes Studienniveau: 
 fortgeschrittene Bachelor bzw. eher Master?
