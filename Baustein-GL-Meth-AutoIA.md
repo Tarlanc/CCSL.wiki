@@ -36,24 +36,24 @@ Umsetzung:
 
 ## Inhalt: 
 * Text-Mining-Anwendungen: Wort-/Textmetriken, diktionärbasierte Verfahren, Sentiment-Analyse, Topic-Modelling
-* Definition, Vorgehensweise und Anwendungsfälle
-* Empfehlenswerte Software-Lösungen (R-Pakete)
-* Interpretation und Validierung der erhaltenen Ergebnisse und Limitationen
+  * Definition, Vorgehensweise und Anwendungsfälle
+  * Empfehlenswerte Software-Lösungen (R-Pakete)
+  * Interpretation und Validierung der erhaltenen Ergebnisse und Limitationen
 
 * Maschinelles Lernen: Überwachte Ansätze, unüberwachte Ansätze, (optional: bestärkendes Lernen)
-* Definition, Vorgehensweise und Anwendungsfälle
-* Empfehlenswerte Software-Lösungen (R- oder Python-Pakete)
-* Interpretation der erhaltenen Ergebnisse und Limitationen
+  * Definition, Vorgehensweise und Anwendungsfälle
+  * Empfehlenswerte Software-Lösungen (R- oder Python-Pakete)
+  * Interpretation der erhaltenen Ergebnisse und Limitationen
 
 * Distributional Semantics & Word Embeddings
-* Definition, Vorgehensweise und Anwendungsfälle
-* Empfehlenswerte Software-Lösungen (R- oder Python-Pakete)
-* Interpretation und Validierung der erhaltenen Ergebnisse und Limitationen
+  * Definition, Vorgehensweise und Anwendungsfälle
+  * Empfehlenswerte Software-Lösungen (R- oder Python-Pakete)
+  * Interpretation und Validierung der erhaltenen Ergebnisse und Limitationen
 
 * optional: syntaktische Analyse (Parsing) & semantische Analyse (Named Entity Recognition)
-* Definition, Vorgehensweise und Anwendungsfälle
-* Empfehlenswerte Software-Lösungen (R- oder Python-Pakete)
-* Interpretation und Validierung der erhaltenen Ergebnisse und Limitationen
+  * Definition, Vorgehensweise und Anwendungsfälle
+  * Empfehlenswerte Software-Lösungen (R- oder Python-Pakete)
+  * Interpretation und Validierung der erhaltenen Ergebnisse und Limitationen
 
 ## Didaktik: 
 Erarbeitung der Inhalte im wesentlichen über Lehrvorträge oder Kurzpräsentationen der Kursteilnehmer:innen; einzelne einfache Verfahren (insbes. aus dem Bereich Text-Mining) können auch an zur Verfügung gestellten Beispieldatensätzen praktisch ausprobiert werden; begleitende Lektüre ausgewählter Beispielstudien
