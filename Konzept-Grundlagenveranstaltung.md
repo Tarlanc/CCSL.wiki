@@ -32,11 +32,11 @@ _Bearbeitet von : Jens Vogelgesang; Jule Scheper, Johanna Schäwel, Hannah Schmi
 
 _Anmerkungen_: Wir empfehlen, die CCS-Grundlagenveranstaltung mit einer allgemeinen Einführung ins Thema zu beginnen. Dafür empfehlen wir unterschiedliche Bausteine, die zu mehreren Sitzungen (Empfehlung zwei bis max. drei Sitzungen) zusammengefasst werden können. So ist es beispielsweise möglich, die allgemeine Einführung mit dem Baustein “Definition und Einbettung von CCS” zu beginnen und erst dann genauer auf die “Entstehung von CCS” einzugehen. Genauso ist es aber möglich, mit der “Entstehung CCS” zu beginnen und erst Entwicklungen hin zu CCS zu besprechen und dann die “Definition und Einbettung von CCS” zu besprechen. Die allgemeine Einführung bietet sich sowohl für theoriefokussierte als auch anwendungsbezogene Kurse an.
 
-* Baustein “Definition und Einbettung von CCS”: Definitionsarbeit (CCS & Computational Methods - z.B. auch Abgrenzung von klassischen Methoden); Einbettung CCS in Forschungsprozess KoWi (Gütekriterien - allgemeine Wiederholung)
-* Baustein “Entstehung CCS”: Überblick über relevante Entwicklungen, die CCS möglich/notwendig gemacht haben (Entstehung und Zugänglichkeit großer Datenmenge + Anwendung/Zugang informatorische Methoden/CM). Bedeutung dieser Entwicklungen für (Kommunikations-)wissenschaft → Entstehung CCS
-* Baustein “Einblicke in Wissenschaft und Wirtschaft”: Beispiele aus Wissenschaft, aber auch Wirtschaft (z.B. Data Scientists) 
-* Baustein “Digitale Daten: Datentypen und Datenstrukturen”: Überblick über unterschiedliche Datentypen und Datenstrukturen 
-* Baustein “Generelle rechtliche, technische und ethische Überlegungen”: (individuelle / gesellschaftliche Perspektive - z.B. wie handle ich selbst * ethisch verantwortlich, aber wie sieht es auch mit Playern wie Google & Co. aus)→ Rolle der GAFAM (Google (Alphabet), Amazon, Facebook, Apple und Microsoft) für das Forschungsfeld der CSS mit Blick auf Datenbesitz und Bereitstellung von Web-Services (z.B. Language to Text, Google Cloud Vision API usw.) → China mit einbeziehen (Alibaba, Baidu ,Tencent) 
+* Baustein [Einbettung und Definition der CCS](Baustein-GL-Einf-Einbettung): Definitionsarbeit (CCS & Computational Methods - z.B. auch Abgrenzung von klassischen Methoden); Einbettung CCS in Forschungsprozess KoWi (Gütekriterien - allgemeine Wiederholung)
+* Baustein [Entstehung der CCS](Baustein-GL-Einf-Entstehung): Überblick über relevante Entwicklungen, die CCS möglich/notwendig gemacht haben (Entstehung und Zugänglichkeit großer Datenmenge + Anwendung/Zugang informatorische Methoden/CM). Bedeutung dieser Entwicklungen für (Kommunikations-)wissenschaft → Entstehung CCS
+* Baustein [Einblicke in Wissenschaft und Wirtschaft](Baustein-GL-Einf-Einblicke): Beispiele aus Wissenschaft, aber auch Wirtschaft (z.B. Data Scientists) 
+* Baustein [Datentypen und Datenstrukturen](Baustein-GL-Einf-Daten): Überblick über unterschiedliche Datentypen und Datenstrukturen 
+* Baustein [Generelle rechtliche, technische und ethische Überlegungen](Baustein-GL-Einf-Ueberlegungen): (individuelle / gesellschaftliche Perspektive - z.B. wie handle ich selbst * ethisch verantwortlich, aber wie sieht es auch mit Playern wie Google & Co. aus)→ Rolle der GAFAM (Google (Alphabet), Amazon, Facebook, Apple und Microsoft) für das Forschungsfeld der CSS mit Blick auf Datenbesitz und Bereitstellung von Web-Services (z.B. Language to Text, Google Cloud Vision API usw.) → China mit einbeziehen (Alibaba, Baidu ,Tencent) 
 
 
 ### Anwendungsfelder
@@ -47,17 +47,18 @@ Unter Anwendungsfeldern werden die groben Einsatzgebiete der CCS gesammelt. Also
 _Anmerkung_: In unserem Baukasten sollten wir zwar alle Bereiche aufzeigen, aber auch deutlich machen, dass sich CCS-Lehrende dann für ihre Veranstaltung auch nur einzelne Bereiche rauspicken können (Empfehlungen, wann welche Bereiche Sinn machen - z.B. welche für Bachelorniveau geeignet sind). Für einzelne Bestandteile können z.B. von uns z.B. Beispielstudien verlinkt werden.
 
 **Daten auf 3 Ebenen:**
-* User Tracking: Automatische Beobachtung und Sammlung von personenbezogenen Daten (z.B: Kommunikationsverhalten auf sozialen Medien, Bildschirmverlauf auf dem Smartphone, Bewegungsdaten) (Julia)
-* Inhalte: Automatische Sammlung von Mediendaten (z.B: Sammlung von Texten aus Datenbanken und Websites, Sammlung von Social Media Posts, Sammlung von Nutzungsinformationen auf Medienseite, Sammlung von social cues wie Links, Likes, Shares, Retweets) (Marc)
-* Metadaten: Automatische Sammlung von Daten über die Welt (z.B.: Data mining von Daten auf Websites und in Repositories) (Gerret)
+* User Tracking: Automatische Beobachtung und Sammlung von personenbezogenen Daten (z.B: Kommunikationsverhalten auf sozialen Medien, Bildschirmverlauf auf dem Smartphone, Bewegungsdaten) (->[Automatische Beobachtung und Sammlung personenbezogener Daten](Baustein-GL-Anw-Beobachtung))
+* Inhalte: Automatische Sammlung von Mediendaten (z.B: Sammlung von Texten aus Datenbanken und Websites, Sammlung von Social Media Posts, Sammlung von Nutzungsinformationen auf Medienseite, Sammlung von social cues wie Links, Likes, Shares, Retweets) (-> [Automatische Sammlung von Mediendaten](Baustein-GL-Anw-Medien))
+* Metadaten: Automatische Sammlung von Daten über die Welt (z.B.: Data mining von Daten auf Websites und in Repositories) (->[Automatische Sammlung von Daten über die Welt](Baustein-GL-Anw-Welt))
 
 **Erkenntnispotentiale:**
-* Auswertung von grossen Datenmengen (z.B: Gigabytes von Logfiles, zigtausende von Bildern, Data Mining in relationalen Datenbanken)
-* Auswertung von neuen Datenquellen (z.B: Bilder, Audio, Video, Sequenzdaten, feinkörnige Längsschnittdaten, Multimodale Inhalte)
-* Klassifikation und Aufspüren von Ereignissen oder Entwicklungen (z.B: Real-Time monitoring von Kommunikation, Pattern detection)
-* Fortschritt in der Wissenschaft / Pushing the boundaries
-* Methodenentwicklung bei der Datenauswertung bekannter Daten (z.B: Testverfahren, neue Reliabilitätsanalysen, simulierte Baseline-Daten, specification curves)
-* Theorieentwicklung und -spezifikation (z.B: Plausibilitätsanalysen mittels Simulation)
+* [Datenanalyse und Erkenntnispotentiale](Baustein-GL-Anw-Analayse)
+  * Auswertung von grossen Datenmengen (z.B: Gigabytes von Logfiles, zigtausende von Bildern, Data Mining in relationalen Datenbanken)
+  * Auswertung von neuen Datenquellen (z.B: Bilder, Audio, Video, Sequenzdaten, feinkörnige Längsschnittdaten, Multimodale Inhalte)
+  * Klassifikation und Aufspüren von Ereignissen oder Entwicklungen (z.B: Real-Time monitoring von Kommunikation, Pattern detection)
+* [Fortschritt in der Wissenschaft / Pushing the Boundaries](Baustein-GL-Anw-Fortschritt)
+  * Methodenentwicklung bei der Datenauswertung bekannter Daten (z.B: Testverfahren, neue Reliabilitätsanalysen, simulierte Baseline-Daten, specification curves)
+  * Theorieentwicklung und -spezifikation (z.B: Plausibilitätsanalysen mittels Simulation)
 
 
 ### Methoden 
@@ -67,18 +68,17 @@ _Bearbeitet von: Julia Niemann-Lenz, Mario Haim, Philipp Müller_
 
 _Anmerkung_: Für unseren Baukasten alles aufzählen, aber dann deutlich machen, dass sich Lehrende einzelne Methoden rauspicken können (Empfehlung, wann was Sinn macht - z.B. für Bachelorniveau). 
 
-* Automatisierte Inhaltsanalyse von Texten (Text Mining, Supervised und Unsupervised ML, Distributional Semantics, Syntaktische Analyse)
-* Computer Vision (Bildanalyse, Video Analyse, Bildklassifikation)
-* Web scraping
-* Zugang zu Datenbanken und API
-* Parallel processing / Cloud Computing
-* Real-Time Auswertungen von Feeds
-* Sequenzanalyse-Verfahren
-* Längsschnittanalyse-Verfahren
-* Automatisierte Tests
-* Agentenbasierte Simulation
-* Monte Carlo Simulation
-* Generieren von Text aus Daten
+* [Datenzugang: Web scraping](Baustein-GL-Meth-Webscraping)
+* [Datenzugang: API](Baustein-GL-Meth-API)
+* [Datenzugang: Datenbanken](Baustein-GL-Meth-Datenbanken)
+* [Datenanalyse: Maschinelles Lernen](Baustein-GL-Meth-Machinelearning)
+* [Datenanalyse: Automatisierte Inhaltsanalyse von Texten](Baustein-GL-Meth-AutoIA)
+* [Datenanalyse: Computer Vision](Baustein-GL-Meth-Computervision)
+* [Datenzugang: Web-Tracking](Baustein-GL-Meth-Tracking)
+* [Online-/Feldexperimente](Baustein-GL-Meth-Experimente)
+* [Datenanalyse: Netzwerkanalyse](Baustein-GL-Meth-Netzwerk)
+* [Simulationen](Baustein-GL-Meth-Simulation)
+* [Datenanalyse: Auswertung Web-Spezifischer Daten](Baustein-GL-Meth-Webdaten)
 
 ### Aspekte
 _Bearbeitet von: Mario Haim, Julian Unkel, Jens Vogelgesang_
@@ -87,14 +87,14 @@ Nachdem in Punkt 2 und 3 ein Überblick gegeben wurde, sollen in diesem Bereich 
 Anmerkung: Hier können selbstverständlich nicht alle Anwendungsbereiche und CMs besprochen werden. Darum auch hier eine Empfehlung, welche sich wann anbieten. 
 
 * Forschungsfragen und Relevanz: Was genau wird in einem Anwendungsfeld untersucht und wieso? Was hat diese Methode für Vorteile gegenüber anderen?
-* Rechtliche Aspekte, Grenzen und nötige Abklärungen: Das betrifft Nutzervereinbarungen, rechtliche Grenzen in der Nutzung und Speicherung von Daten, Schutz von Daten, Lizenzierung von Programmen, Zitation und Veröffentlichung von Inhalten, Open-Data-Bemühungen, Terms-of-Service-Diskussion, "post-API age"
+* [Rechtliche Aspekte](Baustein-GL-Asp-Rechtlich), Grenzen und nötige Abklärungen: Das betrifft Nutzervereinbarungen, rechtliche Grenzen in der Nutzung und Speicherung von Daten, Schutz von Daten, Lizenzierung von Programmen, Zitation und Veröffentlichung von Inhalten, Open-Data-Bemühungen, Terms-of-Service-Diskussion, "post-API age"
   * https://de.ejo-online.eu/digitales/web-scraping-in-deutschland-eine-halblegale-sache 
   * https://www.konsortswd.de/wp-content/uploads/RatSWD_Output4.6_BigData.pdf 
-* Ethische Aspekte: Sowohl im Umgang mit personenbezogenen Daten (über die rechtlichen Grundlagen hinaus!) als auch im Umgang mit der Forschung und den Daten an sich (p-hacking lässt sich wunderbar automatisieren, ist aber nicht vertretbar)
-* Technische Aspekte: Hardware (physische oder virtuelle Server) und Software (R, Python, Facepager usw.), die benötigt wird, verfügbare Programme und Pakete und deren Grenzen und Besonderheiten, bekannte Probleme bei der Anwendung, Anforderungen an Reproduzierbarkeit/Replizierbarkeit (Versionsdokumentierung, Open Materials, Zitation genutzter Software)
-* Welche Archive mit CSS gibt es? Welche kommerziellen Anbieter für Daten gibt es?
-* Aktueller Stand der Forschung: Beispiele aus der aktuellen Forschungsliteratur und kritische Rezeption derselben.
-* Ausblick auf künftige und aktuell in der Forschung behandelte Neuerungen.
+* [Ethische Aspekte](Baustein-GL-Asp-Ethisch): Sowohl im Umgang mit personenbezogenen Daten (über die rechtlichen Grundlagen hinaus!) als auch im Umgang mit der Forschung und den Daten an sich (p-hacking lässt sich wunderbar automatisieren, ist aber nicht vertretbar)
+* [Technische Aspekte](Baustein-GL-Asp-Technisch): Hardware (physische oder virtuelle Server) und Software (R, Python, Facepager usw.), die benötigt wird, verfügbare Programme und Pakete und deren Grenzen und Besonderheiten, bekannte Probleme bei der Anwendung, Anforderungen an Reproduzierbarkeit/Replizierbarkeit (Versionsdokumentierung, Open Materials, Zitation genutzter Software)
+  * Welche Archive mit CSS gibt es? Welche kommerziellen Anbieter für Daten gibt es?
+  * Aktueller Stand der Forschung: Beispiele aus der aktuellen Forschungsliteratur und kritische Rezeption derselben.
+  * Ausblick auf künftige und aktuell in der Forschung behandelte Neuerungen.
 
 ### Programmierkenntnisse
 _Bearbeitet von: Martin Wettstein, Julian Unkel, Julian Hohner_
@@ -106,21 +106,21 @@ Die Auflistung ist bewusst offen gehalten, damit unterschiedliche Programmierspr
 
 **Vorkenntnisse**
 
-* Baustein 1: Grundlagen
-* Baustein 2: Funktionen und Methoden
-* Baustein 3: Kontrollstrukturen
-* Baustein 4: Dateien
-* Baustein 5: 
-* Baustein 6: 
+* [Grundlagen 1: Grundlagen des Programmierens](Baustein-GL-Prog-Grundlagen)
+* [Grundlagen 2: Funktionen](Baustein-GL-Prog-Funktionen)
+* [Grundlagen 3: Kontrollstrukturen](Baustein-GL-Prog-Kontrollstrukturen)
+* [Grundlagen 4: Dateien und Datensätze](Baustein-GL-Prog-Dateien)
+* [Vertiefung: CLIs und Batches](Baustein-GL-Prog-CLI)
+* [Vertiefung: Versionskontrolle](Baustein-GL-Prog-Version)
 
 **Programmiertechniken der CCS**
-* Baustein Textanalyse
-* Baustein Navigation im WWW
-* Baustein Bildanalyse
-* Baustein API verwenden
-* Baustein Monte Carlo Simulation
-* Baustein Agentenbasierte Simulaton
-* Baustein Ausgefallene statistische Verfahren: 
+* [Anwendung: Textanalyse](Baustein-GL-Prog-Textanalyse)
+* [Anwendung: Navigieren im WWW](Baustein-GL-Prog-WWW)
+* [Anwendung: Bildanalyse](Baustein-GL-Prog-Bild)
+* [Anwendung: API verwenden](Baustein-GL-Prog-API)
+* [Anwendung: Monte Carlo Simulation](Baustein-GL-Prog-MC)
+* [Anwendung: Agentenbasierte Modelle](Baustein-GL-Prog-ABM)
+* [Anwendung: Ausgefallene Verfahren](Baustein-GL-Prog-Weitere)
 
 
 # Links/Beschreibungen anderer/vergleichbarer Curricula
