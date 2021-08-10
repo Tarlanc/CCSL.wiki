@@ -59,7 +59,7 @@ Umsetzung ist Teil von: [Anwendung: Textanalyse](Baustein-GL-Prog-Textanalyse)
 * 45-90 min
 
 ## Lehrmaterialien: 
-* * Wettstein, M. (2019), Vorlesung "Computational Communication Science Inhalts- und Datenanalyse mit R”. Universität Zürich (Sitzung 6)
+* Wettstein, M. (2019), Vorlesung "Computational Communication Science Inhalts- und Datenanalyse mit R”. Universität Zürich (Sitzung 6)
 
 ## Mögliche Übungen: 
 * Fragen zu Begriffen
