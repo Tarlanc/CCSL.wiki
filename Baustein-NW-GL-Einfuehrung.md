@@ -2,7 +2,8 @@
 Quick Links: [Home](Home) | [Konzept Netzwerkanalyse](Konzept-Netzwerkanalyse) | [Bausteine](Bausteine)
 
 ## Bezeichnung: 
-* 
+* 1A: Einführung
+
 ## Veranstaltung: 
 Netzwerkanalyse
 
@@ -11,23 +12,29 @@ Startbedingungen und Grundlagen
  
 ## Bearbeitet von: 
 * 
+
 ## Empfohlenes Studienniveau: 
 * 
+
 ## Lernziele: 
 * Studierende erhalten eine Orientierung dazu, was ein Netzwerk ist und welche Anwendungsbereiche der Netzwerkanalyse es gibt.
 
 ## Voraussetzungen: 
 * 
+
 ## Querverweise: 
 * 
+
 ## Inhalt: 
 Eine Einführung in die Netzwerkanalyse soll neugierig machen: auf ungewohnte Erklärungsansätze, neue Methoden und Begriffe, nicht zuletzt auf bunte Bilder. Dazu eignen sich beispielsweise Netzwerkgrafiken, die gemeinsam diskutiert werden, und mit denen Bezüge zum Alltag der Studierenden hergestellt werden. Alltagstaugliche Beispiele sind z.B. das eigene Nutzungsverhalten von Plattformen (network laws), Diffusion von Desinformation oder Gerüchten, epidemiologische Fragestellungen (z.B. R-Wert) oder das soziale Kapital für die Suche nach einem Praktikum oder einem Zimmer in einer neuen Statt (Granovetter weak ties). Zunächst geht es um die Frage: Was sind Netzwerke, und warum Netzwerkanalyse?
 
 
 ## Didaktik: 
 * 
+
 ## Zeitbedarf: 
-* 
+* 90 min
+
 ## Lehrmaterialien: 
 Beispielmaterial: 
 * Newman (2021). A Trippy Visualization Charts the Internet's Growth Since 1997: https://www.wired.com/story/opte-internet-map-visualization/
