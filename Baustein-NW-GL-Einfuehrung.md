@@ -52,10 +52,8 @@ Diffusionskonzepte lassen sich gut in Experimenten verdeutlichen.
 Videos können beispielhaft zur Vertiefung bzw. Selbstlernen eingesetzt werden.
 * Watts, D. J. (2021). From small networks to computational social science.. https://youtu.be/s4ZIv0DfSpM
 
-**Netzwerke der Filmindustrie: **
+**Netzwerke der Filmindustrie:**
 * https://kinomatics.com/the-gender-offender-analysis-how-and-why-we-did-it-part-one/
-
-
 
 
 ## Mögliche Übungen: 
@@ -63,4 +61,9 @@ Videos können beispielhaft zur Vertiefung bzw. Selbstlernen eingesetzt werden.
 ## Mögliche Prüfungsleistung:
 * 
 ## Literatur: 
-* 
+* Barabási, A.-L. (2016). Network Science. Cambridge. Chapter 1: Introduction.
+* Holzer, B. (2020). Netzwerke (2. Aufl.). transcript.
+*  Jansen, D. (2006). Einführung in die Netzwerkanalyse. Grundlagen, Methoden, Forschungsbeispiele. (3.Aufl). Leske+Budrich (Einführungskapitel).
+* Kadushin, C. (2012). Understanding social networks. Oxford University Press (Chapter 1).
+* Menczer, F., Fortunato, S., & Davis, C. A. (2020). A first course in network science. Cambridge University Press. (Introduction)
+
