@@ -28,6 +28,7 @@ Die Einheiten 1 bis 3 können als Überblicksveranstaltung innerhalb eines Semes
 * [Programmierung](Baustein-NW-GL-Programm): Einführung in oder Auffrischung von R oder Python, Vermittlung grundlegender Datenformate (Edge- und Nodelisten), Übersicht über die im Kurs eingesetzten Programmierwerkzeuge (R, Python), ggfs. auch fertige Pakete (Palladio, NodeXL, Gephi etc.).
 
 ### Netzwerkanalyse
+In dieser Einheit lernen die Studierenden die wesentlichen Grundbegriffe und die wichtigsten Maße in der deskriptiven Netzwerkanalyse kennen. Wir beginnen mit einer Einführung in die Graphentheorie als mathematische Grundlage der Netzwerkanalyse, führen dann beschreibende Maße auf verschiedenen Ebenen des Netzwerks ein, bevor wir uns schließlich noch etwas genauer mit der Analyse von Subgruppen beschäftigen.
 
 * [Grundbegriffe](Baustein-NW-Analyse-Begriffe): Elemente von Netzwerken: Knoten, Kanten, Dyaden, Triaden, Componenten, Cluster, Egonetzwerke, etc.
 * [Netzwerk- und Akteursmaße](Baustein-NW-Analyse-Masse): Netzwerkmaße: Dichte, Umfang, Pfaddistanz, etc. / Akteurs- bzw. Zentralitätsmaße: Degree, Closeness, Betweenness, Eigenvector, Transitivität, Reziprozität, etc.
