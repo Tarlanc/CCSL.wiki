@@ -74,8 +74,8 @@ Die Bausteine enthalten folgende Elemente:
 #### Startbedingungen und Grundlagen
 * [Einführung](Baustein-NW-GL-Einfuehrung)
 * [Visualisierung](Baustein-NW-GL-Visual)
-* [Netzwerktheorie](Baustein-NW-GL-Theorie)
-* [Programmierung](Baustein-NW-GL-Programm)
+* [Netzwerktheorie und Netzwerkanalyse](Baustein-NW-GL-Theorie)
+* [Programmierung: Einführung in R oder Pyhton](Baustein-NW-GL-Programm)
 
 #### Netzwerkanalyse
 * [Grundbegriffe](Baustein-NW-Analyse-Begriffe)
