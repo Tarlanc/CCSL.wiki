@@ -35,6 +35,8 @@ In dieser Einheit lernen die Studierenden die wesentlichen Grundbegriffe und die
 * [Teilnetzwerke](Baustein-NW-Analyse-Teile): Componenten, Cliquen, Egonetzwerke, etc.
 
 ### Erhebung von Netzwerkdaten
+Das Modul soll den Studierenden einen ersten Überblick über verschiedene Zugänge und Schwierigkeiten geben, Netzwerkdaten zu erheben.
+
 * [Erhebung von Netzwerkdaten: Datenquellen](Baustein-NW-Erhebung-Quellen): Befragungen (Namens und Netzwerkgeneratoren), Automatische Erfassung von In-Person-Netzwerken, Programmierschnittstellen (APIs), Datamining, Web-Crawling und Scraping, Datenbanken
 * [Erhebung von Netzwerkdaten: Sampling](Baustein-NW-Erhebung-Quellen): Probleme des Netzwerksampling (z.B. Repräsentativität), Sampling Methoden und ihre Vor-/Nachteile
 * [Ethik und verantwortungsvolle Forschung](Baustein-NW-Erhebung-Quellen): Deanonymisierung, Profiling, Erwartungshaltung der Plattformnutzer zur Öffentlichkeit ihrer Daten
