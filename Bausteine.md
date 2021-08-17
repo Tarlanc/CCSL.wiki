@@ -84,8 +84,8 @@ Die Bausteine enthalten folgende Elemente:
 
 #### Datenerhebung
 * [Erhebung von Netzwerkdaten: Datenquellen](Baustein-NW-Erhebung-Quellen)
-* [Erhebung von Netzwerkdaten: Sampling](Baustein-NW-Erhebung-Quellen)
-* [Ethik und verantwortungsvolle Forschung](Baustein-NW-Erhebung-Quellen)
+* [Erhebung von Netzwerkdaten: Sampling](Baustein-NW-Erhebung-Sampling)
+* [Ethik und verantwortungsvolle Forschung](Baustein-NW-Erhebung-Verantwortung)
 
 #### Advanced Network Analysis Methods
 * [Statistische Modellierung: Exponential Random Graph Models (ERGM) und Stochastic Actor-Oriented Modeling (SAOM)](Baustein-NW-Advanced-Modellierung)
