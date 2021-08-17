@@ -24,7 +24,8 @@ BA
 ## Querverweise: 
 * 
 ## Inhalt: 
-* 
+Die Visualisierung von Netzwerken kann einen gut verständlichen Einstieg in die grundlegenden Begriffe geben, erste Analyseansätze verdeutlichen und erste Erfolgserlebnisse vermitteln. Die Studierenden visualisieren einen vorbereiteten Datensatz mit einem Programm wie Gephi, probieren verschiedene Möglichkeiten aus und klären die grundlegenden Begriffe: Knoten und Kanten. Ergänzend können Netzwerke auf Papier oder an der Tafel gezeichnet werden, um die Begriffe Knoten und Kanten zu verdeutlichen. Dabei wird kritisch diskutiert, welche Möglichkeiten und Grenzen auftreten, wenn Aussagen aus Visualisierungen abgeleitet werden. Für weiterführende Themen der Visualisierung und die Verwendung von R oder Python gibt es eine erweiterte Lerneinheit (siehe unten).
+
 ## Didaktik: 
 * 
 ## Zeitbedarf: 
