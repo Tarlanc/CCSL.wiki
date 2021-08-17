@@ -2,7 +2,8 @@
 Quick Links: [Home](Home) | [Konzept Netzwerkanalyse](Konzept-Netzwerkanalyse) | [Bausteine](Bausteine)
 
 ## Bezeichnung: 
-* 
+Sampling/Erhebungs-Methoden
+ 
 ## Veranstaltung: 
 Netzwerkanalyse
 
