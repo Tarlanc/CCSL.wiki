@@ -24,7 +24,10 @@ Startbedingungen und Grundlagen
 ## Querverweise: 
 * 
 ## Inhalt: 
-* 
+Sozialwissenschaftliche Netzwerkanalyse kann einmal als methodischer und einmal als theoretischer Ansatz verstanden werden. Aus methodischer Sicht handelt es sich um eine universelle Methode, mit der beliebige Daten analysiert werden, wobei diese Daten als Graph abgebildet werden. Aus Fällen und Variablen werden Kanten und Knoten. In Netzwerken zu denken bedeutet aber auch, dass eine bestimmte inhaltlich-theoretische Perspektive eingenommen wird: Netzwerke sind in der sozialen Welt tatsächlich anzutreffen, so dass sich das Verhalten von Akteuren aus ihrer Einbindung in Netzwerke erklären lässt. 
+
+Die Sitzung verdeutlicht erstens den Unterschied zwischen methodischem und theoretischem Ansatz, indem verschiedene Interpretationen des Netzwerkbegriffs diskutiert werden: nominale Definition vs. Realdefinition, Netzwerke als Abbildung von flows vs. states, Beziehungen als Einflussfaktoren auf vs. als Ergebnis von Verhalten. Zweitens werden beispielhaft sozialwissenschaftliche Theorien  besprochen, die mit dem Netzwerkbegriff operieren. 
+ 
 ## Didaktik: 
 * 
 ## Zeitbedarf: 
