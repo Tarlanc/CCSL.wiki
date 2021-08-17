@@ -34,7 +34,7 @@ In dieser Einheit lernen die Studierenden die wesentlichen Grundbegriffe und die
 * [Netzwerk- und Akteursmaße](Baustein-NW-Analyse-Masse): Netzwerkmaße: Dichte, Umfang, Pfaddistanz, etc. / Akteurs- bzw. Zentralitätsmaße: Degree, Closeness, Betweenness, Eigenvector, Transitivität, Reziprozität, etc.
 * [Teilnetzwerke](Baustein-NW-Analyse-Teile): Componenten, Cliquen, Egonetzwerke, etc.
 
-### Datenerhebung
+### Erhebung von Netzwerkdaten
 * [Erhebung von Netzwerkdaten: Datenquellen](Baustein-NW-Erhebung-Quellen): Befragungen (Namens und Netzwerkgeneratoren), Automatische Erfassung von In-Person-Netzwerken, Programmierschnittstellen (APIs), Datamining, Web-Crawling und Scraping, Datenbanken
 * [Erhebung von Netzwerkdaten: Sampling](Baustein-NW-Erhebung-Quellen): Probleme des Netzwerksampling (z.B. Repräsentativität), Sampling Methoden und ihre Vor-/Nachteile
 * [Ethik und verantwortungsvolle Forschung](Baustein-NW-Erhebung-Quellen): Deanonymisierung, Profiling, Erwartungshaltung der Plattformnutzer zur Öffentlichkeit ihrer Daten
