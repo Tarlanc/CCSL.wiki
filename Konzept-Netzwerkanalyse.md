@@ -14,10 +14,10 @@ Das folgende Beispielcurriculum soll Anregungen für Dozierende geben, die einen
 
 Die einzelnen Einheiten bauen aufeinander auf, je nach Ausrichtung des Kurses sollte aber eine Auswahl getroffen und ggf. umgestellt werden. Zu unterscheiden sind Basiseinheiten von erweiterten Lerneinheiten:
 
-* 1 Einführung (Basiseinheit): Die erste Einheit ist als Einführung in Methoden und Theorien konzipiert. Sie soll über die Diskussion von Anwendungsfeldern und über Visualisierungen einen Einstieg in die Welt der Netzwerke ermöglichen.
-* 2 Grundlagen (Basiseinheit): Es folgt eine Einführung in Grundlagen der empirischen Netzwerkanalyse. Zu den einzelnen Themen werden praktische Übungen mit R oder Python durchgeführt.
-* 3 Datenerhebung (Erweiterte Einheit): Aus dem Bereich der Datenerhebung empfiehlt es sich für B.A.-Kurse eine Auswahl zu treffen oder eigenständige Kurse im M.A. anzubieten.
-* 4 Modellierung (Erweiterte Einheit): Die Vermittlung von Modellierungstechniken wird ausschließlich für weiterführende Kurs in M.A.-Studiengängen empfohlen.
+1. Einführung (Basiseinheit): Die erste Einheit ist als Einführung in Methoden und Theorien konzipiert. Sie soll über die Diskussion von Anwendungsfeldern und über Visualisierungen einen Einstieg in die Welt der Netzwerke ermöglichen.
+2. Grundlagen (Basiseinheit): Es folgt eine Einführung in Grundlagen der empirischen Netzwerkanalyse. Zu den einzelnen Themen werden praktische Übungen mit R oder Python durchgeführt.
+3. Datenerhebung (Erweiterte Einheit): Aus dem Bereich der Datenerhebung empfiehlt es sich für B.A.-Kurse eine Auswahl zu treffen oder eigenständige Kurse im M.A. anzubieten.
+4. Modellierung (Erweiterte Einheit): Die Vermittlung von Modellierungstechniken wird ausschließlich für weiterführende Kurs in M.A.-Studiengängen empfohlen.
 
 Die Einheiten 1 bis 3 können als Überblicksveranstaltung innerhalb eines Semesters mit 14 Terminen von jeweils 90 Minuten Präsenzzeit umgesetzt werden. Wesentlich ist, dass Studierende darüber hinaus zum Selbststudium angehalten werden, um sich zum Beispiel Grundlagen von R oder Python anzueignen. Aus den erweiterten Einheiten kann entweder eine Auswahl getroffen werden, jede der Teileinheiten eignet sich aber auch für eigenständige semesterfüllende Kurse.
 
