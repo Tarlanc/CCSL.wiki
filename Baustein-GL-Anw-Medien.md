@@ -36,7 +36,7 @@ Teilweise redundant oder eng verbunden mit:
 * [Datenanalyse: Automatisierte Inhaltsanalyse von Texten](Baustein-GL-Meth-AutoIA)
 
 ## Inhalt: 
-Automatische Sammlung von Mediendaten (z.B: Sammlung von Texten aus Datenbanken und Websites, Sammlung von Social Media Posts, Sammlung von Nutzungsinformationen auf Medienseite, Sammlung von social cues wie Links, Likes, Shares, Retweets)
+Automatische Sammlung von Mediendaten (z.B.: Sammlung von Texten aus Datenbanken und Websites, Sammlung von Social Media Posts, Sammlung von Nutzungsinformationen auf Medienseite, Sammlung von social cues wie Links, Likes, Shares, Retweets)
 
 Technisches Hintergrundwissen:
 * HTML
