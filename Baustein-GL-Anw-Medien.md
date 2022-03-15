@@ -44,6 +44,7 @@ Technisches Hintergrundwissen:
 * Datenbanken
 
 Anwendungsfelder:
+
 KoWi:
 *  Medieninhaltsforschung (z.B. Konfliktberichterstattung oder Wahlkampfforschung)
 *  Anschlusskommunikation / Kommentare auf sozialen Medien (z.B. Hate Speech oder Populismus-Forschung)
